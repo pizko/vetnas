@@ -630,7 +630,7 @@ def build_home(p):
     <p class="label">02 / Диагностика</p>
     <h2 id="diag-h"><span class="l"><span class="rise"><span>Мы не</span></span><span class="rise" style="--d:90ms"><span>гадаем.</span></span></span><span class="l"><span class="rise" style="--d:180ms"><span>Мы</span></span><span class="rise" style="--d:270ms"><span>диагностируем.</span></span></span></h2>
     <div class="diag-img" data-reveal>{img("uzi-koshka", "Врач клиники с пациентом у аппарата УЗИ", sizes="(max-width:1180px) 100vw, 36vw")}</div>
-    <nav aria-label="Диагностика"><a href="{u('uzi')}">УЗИ ↗</a><a href="{u('ekg-zhivotnym-ramenskoe')}">ЭКГ / ЭХО ↗</a><a href="{u('rentgen')}">Рентген ↗</a><a href="{u('laboratoriya-vns')}">Лаборатория ↗</a><a href="{u('kardiologiya')}">Кардиология ↗</a><a href="{u('dermatologiya-endokrinologiya')}">Дерматологическая диагностика ↗</a></nav>
+    <nav aria-label="Диагностика"><a href="{u('uzi')}">УЗИ ↗</a><a href="{u('ekg-zhivotnym-ramenskoe')}">ЭКГ / ЭХО ↗</a><a href="{u('rentgen')}">Визуальная диагностика ↗</a><a href="{u('laboratoriya-vns')}">Лаборатория ↗</a><a href="{u('kardiologiya')}">Кардиология ↗</a><a href="{u('dermatologiya-endokrinologiya')}">Дерматологическая диагностика ↗</a></nav>
   </div>
 </section>
 
