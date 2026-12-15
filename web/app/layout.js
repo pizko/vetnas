@@ -11,7 +11,7 @@ const SERVICE_LINKS = [
   ['/lechenie-sobak', 'Лечение собак'],
   ['/vakcinaciya-priem-chipirovanie', 'Вакцинация и чипирование'],
   ['/laboratoriya-vns', 'Лаборатория'],
-  ['/rentgen', 'Рентген'],
+  ['/rentgen', 'Визуальная диагностика'],
   ['/uzi', 'УЗИ'],
   ['/kardiologiya', 'Кардиология'],
   ['/dermatologiya-endokrinologiya', 'Дерматология'],
